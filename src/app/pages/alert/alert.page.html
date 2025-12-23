@@ -1,0 +1,32 @@
+
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Alertas Ionic</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <ion-button expand="block" (click)="presentAlert()">
+    Alerta simple
+  </ion-button>
+
+  <ion-button expand="block" color="secondary" (click)="presentAlertMultilpeButton()">
+    Alerta múltiples botones
+  </ion-button>
+
+  <ion-button expand="block" color="danger" (click)="presentAlertMultilpeButtonAction()">
+    Alerta con acciones
+  </ion-button>
+
+  <ion-card *ngIf="handlerMessage || roleMessage">
+    <ion-card-header>
+      <ion-card-title>Resultado</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <p *ngIf="handlerMessage">{{ handlerMessage }}</p>
+      <p *ngIf="roleMessage">{{ roleMessage }}</p>
+    </ion-card-content>
+  </ion-card>
+
+</ion-content>
